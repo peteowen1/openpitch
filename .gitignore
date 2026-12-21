@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+*.engine
+*.onnx
+*.pt
+*.pkl
+*.mp4
+*.mkv
+*.parquet
+*.jsonl
+open_exports/
+weights/

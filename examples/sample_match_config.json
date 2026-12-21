@@ -1,0 +1,33 @@
+{
+  "home_code": "HOME",
+  "away_code": "AWAY",
+  "home_rgb": [205, 45, 45],
+  "away_rgb": [30, 60, 180],
+  "home_attacks_right_h1": true,
+  "home_xi": [
+    [1, "Home GK", "GK"],
+    [2, "Home RB", "RB"],
+    [4, "Home RCB", "RCB"],
+    [6, "Home LCB", "LCB"],
+    [3, "Home LB", "LB"],
+    [5, "Home DM", "DM"],
+    [8, "Home RCM", "RCM"],
+    [10, "Home LCM", "LCM"],
+    [7, "Home RW", "RW"],
+    [11, "Home LW", "LW"],
+    [9, "Home CF", "CF"]
+  ],
+  "away_xi": [
+    [1, "Away GK", "GK"],
+    [2, "Away RB", "RB"],
+    [4, "Away RCB", "RCB"],
+    [6, "Away LCB", "LCB"],
+    [3, "Away LB", "LB"],
+    [5, "Away DM", "DM"],
+    [8, "Away RCM", "RCM"],
+    [10, "Away LCM", "LCM"],
+    [7, "Away RW", "RW"],
+    [11, "Away LW", "LW"],
+    [9, "Away CF", "CF"]
+  ]
+}
