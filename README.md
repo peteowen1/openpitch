@@ -1,4 +1,4 @@
-# OpenPitch — Local GPU Broadcast Video → 3D Tracking & Play-by-Play (`$0.00`)
+# OpenPitch — Local GPU Broadcast Video → 3D Tracking & Play-by-Play (`$0.00`) <img src="man/figures/logo.png" align="right" height="139" alt="openpitch hex logo" />
 
 OpenPitch extracts **25 Hz 3D player + ball tracking** (`x, y, z_m`) and **autonomous zero-Opta play-by-play events** (including defensive pressure qualifiers `nearest_defender_m` and `pressure_tier`) directly from single-camera TV football broadcasts on a single consumer GPU — with **zero API costs**, **zero Opta/commercial inputs**, and **zero manual labels**.
 
